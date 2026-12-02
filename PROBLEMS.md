@@ -1,13 +1,13 @@
 # 🧠 LeetCode Solutions
 
-> All **302** problems solved in Java — auto-updated on every push.
-> Last updated: 01 Dec 2026, 18:13 UTC
+> All **303** problems solved in Java — auto-updated on every push.
+> Last updated: 02 Dec 2026, 07:53 UTC
 
 ## 📊 Summary
 
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | Total |
 |:-------:|:---------:|:-------:|:-----:|
-| 140 | 116 | 46 | 302 |
+| 139 | 118 | 46 | 303 |
 
 ---
 
@@ -36,7 +36,7 @@
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | 🔴 Hard | `Arrays` | 2026-04-13 |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | 🟢 Easy | `Strings` | 2026-04-17 |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy | `Numbers` | 2026-04-12 |
-| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | 🟢 Easy | `TwoPointers` | 2026-05-05 |
+| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | 🟡 Medium | `TwoPointers` | 2026-05-05 |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 🟢 Easy | `BinarySearch` | 2026-05-20 |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | `DynamicProgramming` | 2026-06-10 |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | 🟡 Medium | `Arrays` | 2026-04-24 |
@@ -129,6 +129,7 @@
 | 1189 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | 🟢 Easy | `Strings` | 2026-06-22 |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/) | 🟡 Medium | `Strings` | 2026-09-27 |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | 🟡 Medium | `Maths` | 2026-12-01 |
+| 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | 🟡 Medium | `Strings` | 2026-12-02 |
 | 1254 | [Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/) | 🟡 Medium | `Arrays` | 2026-11-24 |
 | 1260 | [Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | 🟢 Easy | `Arrays` | 2026-07-20 |
 | 1267 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | 🟡 Medium | `Arrays` | 2026-11-23 |
