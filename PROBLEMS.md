@@ -1,13 +1,13 @@
 # 🧠 LeetCode Solutions
 
-> All **305** problems solved in Java — auto-updated on every push.
-> Last updated: 04 Dec 2026, 12:54 UTC
+> All **306** problems solved in Java — auto-updated on every push.
+> Last updated: 05 Dec 2026, 17:56 UTC
 
 ## 📊 Summary
 
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | Total |
 |:-------:|:---------:|:-------:|:-----:|
-| 140 | 118 | 47 | 305 |
+| 140 | 119 | 47 | 306 |
 
 ---
 
@@ -263,6 +263,7 @@
 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | 🟢 Easy | `Arrays` | 2026-09-24 |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | 🟡 Medium | `Arrays` | 2026-10-29 |
 | 3558 | [Number of Ways to Assign Edge Weights I](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i/) | 🟡 Medium | `Tree` | 2026-06-12 |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | 🟡 Medium | `Strings` | 2026-12-05 |
 | 3568 | [Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | 🟡 Medium | `BitManipulation` | 2026-09-03 |
 | 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | 🟡 Medium | `Strings` | 2026-06-16 |
 | 3614 | [Process String with Special Operations II](https://leetcode.com/problems/process-string-with-special-operations-ii/) | 🔴 Hard | `Strings` | 2026-06-17 |
