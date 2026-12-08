@@ -1,13 +1,13 @@
 # 🧠 LeetCode Solutions
 
-> All **308** problems solved in Java — auto-updated on every push.
-> Last updated: 07 Dec 2026, 18:15 UTC
+> All **309** problems solved in Java — auto-updated on every push.
+> Last updated: 08 Dec 2026, 17:16 UTC
 
 ## 📊 Summary
 
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | Total |
 |:-------:|:---------:|:-------:|:-----:|
-| 140 | 120 | 48 | 308 |
+| 140 | 121 | 48 | 309 |
 
 ---
 
@@ -199,6 +199,7 @@
 | 2161 | [Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | 🟡 Medium | `Arrays` | 2026-06-08 |
 | 2196 | [Create Binary Tree From Descriptions](https://leetcode.com/problems/create-binary-tree-from-descriptions/) | 🟡 Medium | `Tree` | 2026-06-07 |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | 🟢 Easy | `Strings` | 2026-11-23 |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 Medium | `Arrays` | 2026-12-08 |
 | 2265 | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | 🟡 Medium | `Tree` | 2026-09-17 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | 🔴 Hard | `DynamicProgramming` | 2026-10-10 |
 | 2287 | [Rearrange Characters to Make Target String](https://leetcode.com/problems/rearrange-characters-to-make-target-string/) | 🟢 Easy | `Strings` | 2026-06-22 |
