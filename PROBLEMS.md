@@ -1,13 +1,13 @@
 # 🧠 LeetCode Solutions
 
-> All **309** problems solved in Java — auto-updated on every push.
-> Last updated: 08 Dec 2026, 17:16 UTC
+> All **310** problems solved in Java — auto-updated on every push.
+> Last updated: 09 Dec 2026, 15:37 UTC
 
 ## 📊 Summary
 
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | Total |
 |:-------:|:---------:|:-------:|:-----:|
-| 140 | 121 | 48 | 309 |
+| 140 | 121 | 49 | 310 |
 
 ---
 
@@ -204,6 +204,7 @@
 | 2267 | [ Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | 🔴 Hard | `DynamicProgramming` | 2026-10-10 |
 | 2287 | [Rearrange Characters to Make Target String](https://leetcode.com/problems/rearrange-characters-to-make-target-string/) | 🟢 Easy | `Strings` | 2026-06-22 |
 | 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | 🟢 Easy | `Strings` | 2026-06-02 |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | 🔴 Hard | `Strings` | 2026-12-09 |
 | 2333 | [Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | 🟡 Medium | `Arrays` | 2026-10-10 |
 | 2409 | [Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together/) | 🟢 Easy | `Strings` | 2026-11-24 |
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | 🟢 Easy | `Numbers` | 2026-07-14 |
