@@ -1,13 +1,13 @@
 # 🧠 LeetCode Solutions
 
-> All **310** problems solved in Java — auto-updated on every push.
-> Last updated: 09 Dec 2026, 15:37 UTC
+> All **312** problems solved in Java — auto-updated on every push.
+> Last updated: 11 Dec 2026, 17:37 UTC
 
 ## 📊 Summary
 
 | 🟢 Easy | 🟡 Medium | 🔴 Hard | Total |
 |:-------:|:---------:|:-------:|:-----:|
-| 140 | 121 | 49 | 310 |
+| 140 | 123 | 49 | 312 |
 
 ---
 
@@ -203,6 +203,7 @@
 | 2265 | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | 🟡 Medium | `Tree` | 2026-09-17 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | 🔴 Hard | `DynamicProgramming` | 2026-10-10 |
 | 2287 | [Rearrange Characters to Make Target String](https://leetcode.com/problems/rearrange-characters-to-make-target-string/) | 🟢 Easy | `Strings` | 2026-06-22 |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | 🟡 Medium | `Arrays` | 2026-12-11 |
 | 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | 🟢 Easy | `Strings` | 2026-06-02 |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | 🔴 Hard | `Strings` | 2026-12-09 |
 | 2333 | [Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | 🟡 Medium | `Arrays` | 2026-10-10 |
@@ -325,6 +326,7 @@
 | 3955 | [Valid Binary Strings With Cost Limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/) | 🟡 Medium | `Numbers` | 2026-06-07 |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | 🟢 Easy | `Arrays` | 2026-11-24 |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | 🟡 Medium | `Strings` | 2026-11-23 |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | 🟡 Medium | `SlidingWindow` | 2026-12-11 |
 
 ---
 
